@@ -6,6 +6,42 @@
 	<title>Document</title>
 	<link rel="stylesheet" href="style.css">
 </head>
+
+<style>
+	
+
+	*{ margin:0;
+	box-sizing: border-box;
+	}
+	body > * {min-height: 100vh;
+
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+	}
+
+	html {scroll-snap-type: y mandatory;}
+
+	body > * {scroll-snap-align: center;}
+
+	
+
+	#fixed{
+		position: fixed;
+		top: 0; left: 0;
+		width: 100%;
+		justify-content: space-between;
+		padding: 10vh;
+	}
+			
+		body > * {font-size: 8vw;}
+		
+		#fixed {font-style: italic;}
+
+</style>
+
+
 <body>
 
 	<h1>Ten Principles for Good Design.</h1>
